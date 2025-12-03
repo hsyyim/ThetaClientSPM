@@ -12,6 +12,8 @@ DerivedData/
 *.ipa
 *.dSYM.zip
 *.dSYM
+# xcframework 내의 dSYM은 허용
+!Resources/**/*.dSYM
 
 # Swift Package Manager
 .build/
